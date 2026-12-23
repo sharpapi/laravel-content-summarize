@@ -172,6 +172,20 @@ Select `sharpapi/laravel-content-summarize` when Boost lists the packages it fou
 
 ---
 
+## Links
+
+Learn more about the [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Paraphrase Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/paraphrase-text)
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
+- [Advanced Text Translator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/advanced-text-translator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Support & Feedback
 
 For issues or suggestions, please:
